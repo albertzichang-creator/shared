@@ -33,7 +33,7 @@ http://192.168.0.1:5344/rtp/239.21.2.197:5002?fcc=150.138.8.132:8027
 http://192.168.0.1:5344/rtp/239.21.2.199:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-name="贵州卫视-4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/贵州卫视4K.png" group-title="💎 4K超高清" catchup="none" catchup-days="7" resolution="3840x2160" ,贵州卫视4K
 http://192.168.0.1:5344/rtp/239.21.2.198:5002?fcc=150.138.8.132:8027
-#EXTINF:-1 tvg-name="江西卫视-4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/江西卫视卫视4K.png" group-title="💎 4K超高清" catchup="none" catchup-days="7" resolution="3840x2160"  ,江西卫视4K
+#EXTINF:-1 tvg-name="江西卫视-4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/江西卫视卫视4K.png" group-title="💎 4K超高清" catchup="none" catchup-days="7" resolution="3840x2160" ,江西卫视4K
 http://192.168.0.1:5344/rtp/239.21.2.200:5002?fcc=150.138.8.132:8027
 
 
