@@ -25,7 +25,7 @@ http://192.168.0.1:5344/rtp/239.21.2.184:5002?fcc=150.138.8.132:8027
 http://192.168.0.1:5344/rtp/239.21.2.185:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-name="山东卫视-4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东卫视4K.png" group-title="💎 4K超高清" catchup="none" catchup-days="7" resolution="3840x2160" ,山东卫视4K
 http://192.168.0.1:5344/rtp/239.21.2.179:5002?fcc=150.138.8.132:8027
-#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视-4K" tvg-logo="https://gh.proxy.com/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/辽宁卫视4K.png" group-title="💎 4K超高清" tvg-chno="213" tvg-shift="0" catchup="default" catchup-days="7" resolution="3840x2160" ,辽宁卫视4K
+#EXTINF:-1 tvg-name="辽宁卫视-4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/辽宁卫视4K.png" group-title="💎 4K超高清" catchup="none" catchup-days="7" resolution="3840x2160" ,辽宁卫视4K
 http://192.168.0.1:5344/rtp/239.21.2.196:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-name="天津卫视-4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/天津卫视4K.png" group-title="💎 4K超高清" catchup="none" catchup-days="7" resolution="3840x2160" ,天津卫视4K
 http://192.168.0.1:5344/rtp/239.21.2.197:5002?fcc=150.138.8.132:8027
